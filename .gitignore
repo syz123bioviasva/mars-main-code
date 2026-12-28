@@ -1,0 +1,27 @@
+# datasets
+marsdata/
+cfgops/mar20/images/
+cfgops/mar20/annotations/
+
+# weights and checkpoints
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# logs and generated dumps
+logs/
+*.log
+model_analysis/
+yolov8_analysis/
+
+# OS
+.DS_Store
+Thumbs.db
